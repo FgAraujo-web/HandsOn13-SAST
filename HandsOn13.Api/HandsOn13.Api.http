@@ -1,0 +1,6 @@
+@HandsOn13.Api_HostAddress = http://localhost:5154
+
+GET {{HandsOn13.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

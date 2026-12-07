@@ -1,0 +1,24 @@
+﻿.vs/
+**/bin/
+**/obj/
+**/TestResults/
+**/.sonarqube/
+**/.scannerwork/
+**/.codeql/
+*.user
+*.suo
+*.db
+*.db-*
+*.log
+*.trx
+.env*
+appsettings.Local.json
+coverage/
+!docs/analysis/roslyn/after/roslyn-build.log
+!docs/analysis/roslyn/before/roslyn-build.log
+
+# SAST - Evidencias Roslyn
+
+# SAST - Evidencias Roslyn
+!docs/analysis/roslyn/before/roslyn-build.log
+!docs/analysis/roslyn/after/roslyn-build.log

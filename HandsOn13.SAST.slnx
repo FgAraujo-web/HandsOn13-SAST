@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HandsOn13.Api/HandsOn13.Api.csproj" />
+  <Project Path="HandsOn13.Tests/HandsOn13.Tests.csproj" />
+</Solution>
