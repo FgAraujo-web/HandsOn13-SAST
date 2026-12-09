@@ -1,4 +1,3 @@
-
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
@@ -19,7 +18,7 @@ app.MapGet("/api/health", () => Results.Ok(new
     topic = "SAST"
 }));
 
-app.Run();
+await app.RunAsync().ConfigureAwait(false);
 
 // Necessario para os testes de integracao com WebApplicationFactory.
 #pragma warning disable CA1515
