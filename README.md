@@ -674,19 +674,17 @@ Foram identificadas as seguintes limitações e oportunidades de evolução:
 
 Como evolução futura, poderá ser considerada a integração de mecanismos adicionais de segurança, nomeadamente DAST, SCA e políticas de bloqueio de integração de código.
 
+
 ## 15. Documentação técnica
 
-O laboratório será complementado por um manual técnico em português de Portugal, contendo:
+O laboratório é complementado por um manual técnico completo, em português de Portugal, que documenta a implementação, configuração, análise estática, correções, testes automatizados e resultados obtidos.
 
-- Enquadramento conceptual;
-- Arquitetura da solução;
-- Configuração das ferramentas;
-- Análise dos problemas identificados;
-- Exemplos BEFORE e AFTER;
-- Testes automatizados;
-- Configuração das pipelines;
-- Evidências reais das análises;
-- Resultados e conclusões.
+### Manual técnico — PDF
+
+[Consultar ou descarregar o Manual Técnico HANDS-ON #13 — SAST | SecureCode Lab](docs/HANDS-ON_13_Manual_Tecnico_SAST_PontoTec.pdf)
+
+O manual inclui 17 capítulos, exemplos de código BEFORE/AFTER, diagramas e evidências reais das análises realizadas com Roslyn, CodeQL e SonarQube Cloud.
+
 
 ## 16. Referências
 
