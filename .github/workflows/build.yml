@@ -55,7 +55,7 @@ jobs:
         env:
           SONAR_TOKEN: ${{ steps.auth.outputs.sonar-token }}
         run: |
-          $scanner = "$env:USERPROFILE\.sonar\cache\scanner"
+          $scanner = "$env:USERPROFILE\.sonar\cache\scanner\dotnet-sonarscanner.exe"
 
           & $scanner begin `
             /k:"FgAraujo-web_HandsOn13-SAST" `
