@@ -19,8 +19,3 @@ app.MapGet("/api/health", () => Results.Ok(new
 }));
 
 await app.RunAsync().ConfigureAwait(false);
-
-// Necessario para os testes de integracao com WebApplicationFactory.
-#pragma warning disable CA1515
-public partial class Program { }
-#pragma warning restore CA1515
